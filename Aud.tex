@@ -1,0 +1,269 @@
+\documentclass[letterpaper,11pt]{article}
+
+% Core Packages
+\usepackage{titlesec}                 % For custom section titles
+\usepackage[usenames,dvipsnames]{color}% For custom colors (used in title rule)
+\usepackage{enumitem}                 % For customizing lists (itemize) - Loaded only once now
+\usepackage[hidelinks]{hyperref}      % For clickable links (email, web) without boxes
+\usepackage{fancyhdr}                 % For controlling headers/footers (here, making them empty)
+\usepackage[english]{babel}           % For proper hyphenation and language settings
+\usepackage{fontawesome5}             % For icons (phone, email, GitHub, LinkedIn)
+\usepackage[top=0.2in, left=0.3in, right=0.3in, bottom = 0in]{geometry} % Precise margin control
+\input{glyphtounicode}               % Improve PDF copy-paste/accessibility
+\pdfgentounicode=1                   % Improve PDF copy-paste/accessibility
+
+% Page Style Setup
+\pagestyle{fancy}                    % Use fancyhdr for page style
+\fancyhf{}                           % Clear all header and footer fields
+\fancyfoot{}                         % Clear footer
+\renewcommand{\headrulewidth}{0pt}    % No header rule
+\renewcommand{\footrulewidth}{0pt}    % No footer rule
+
+% Document Layout Settings
+\urlstyle{same}                      % Use standard font for URLs
+\raggedbottom                        % Allow vertical space to stretch at page bottom
+\raggedright                         % Do not justify text right
+\setlength{\tabcolsep}{0in}          % No padding between columns in tabular environments
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\bfseries % Style: small caps, ragged right, bold
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}] % Format: rule below title
+
+%-------------------------
+% Custom commands for Resume Structure
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}} % List item with small font and reduced vertical space after
+  }
+}
+
+% \newcommand{\classesList}[4]{...} % Removed as it was defined but not used
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item % Item for the heading list, slightly reduce space above
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r} % Full width table, align top
+      \textbf{#1} & \textbf{\small #2} \\ % Left: Bold Title, Right: Bold Small Date
+      \textit{\small#3} & \textit{\small #4} \\ % Left: Italic Small Subtitle, Right: Italic Small Location/Details
+    \end{tabular*}\vspace{-7pt} % Reduce space after the subheading block
+}
+
+\newcommand{\resumeSubSubheading}[2]{ % Simpler version for two italic items
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r} % Slightly less width
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{ % For project titles and tech stack
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r} % Full width table
+      \small#1 & \textbf{\small #2}\\ % Left: Small Title/Link, Right: Bold Small Tech Stack/Date
+    \end{tabular*}\vspace{-7pt} % Reduce space after
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}} % Item with even more reduced space after
+
+% Customize bullet points
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$} % Smaller bullet for level 1
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$} % Smaller bullet for level 2
+
+% Custom list environments for structure (wrappers around itemize)
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]} % Start list with no indent/label
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}} % Standard itemize start (uses custom bullets)
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}} % End itemize and reduce space after
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge\scshape Shanmukha Jwalith Kristam} \\ \vspace{2pt}
+    \raisebox{-0.1\height}\faMapMarker\ NY ~
+    \raisebox{-0.1\height}\faPhone\ (862) 263-3396 ~ \href{mailto:jwalithkristam@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ shanmukhajwalith@gmail.com} ~
+    \href{https://github.com/jwalith}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/jwalith}} ~
+    \href{http://www.linkedin.com/in/jwalith-kristam/}{\raisebox{-0.2\height}\faLinkedin\ \underline{in/jwalith-kristam}} ~
+    \vspace{-13pt}
+\end{center}
+\vspace{-5pt}
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Stony Brook University}
+      {Aug 2023 -- May 2025}{\textbf{Master of Science in 
+ Data Science}}
+ {\textnormal{GPA: 3.61/4}} 
+ %{\textnormal{}}
+ \resumeItem{{\textnormal{Relevant Courses:} Large Language Models, Statistical Learning, Statistical Computing, Big Data Analytics, Probability.}}
+      \vspace{-4pt}
+       \vspace{4pt}
+ \resumeSubheading
+      {GITAM University}{Jun 2016 -- Apr 2020}
+      {\textbf{Bachelor of Technology in Computer Science}}
+      {\textnormal{GPA: 8.1/10}}
+      %{\textnormal{}}
+       \resumeItem{{\textnormal{Relevant Courses}: Data Structures \& Algorithms, Operating Systems, Machine Learning,  Data Mining, Calculus.}}
+ \vspace{-5pt}  
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{WORK EXPERIENCE}
+
+  \resumeSubHeadingListStart
+  \resumeSubheading
+      {Welspot }{May 2024 -- Aug 2024}
+      {\textnormal{Data Science Intern}}
+      {\textnormal{Miami, Florida}}
+    \vspace{-5pt}
+     \resumeItemListStart
+
+     \resumeItem {Developed and compared \textbf{XGBoost and RNN (PyTorch) models} on \textbf{AWS SageMake}r for 3-month cash flow and \textbf{risk forecasting}, achieving 86\% accuracy with XGBoost as the final production model.}
+      % \resumeItem{Performed \textbf{time series decomposition} and \textbf{correlation analysis} to refine risk factors and boost model reliability.}
+      \resumeItem{Conducted \textbf{causal analysis} to identify key drivers of cash flow variability. Cleaned time series data and \textbf{engineered} lag, trend, and seasonality features, improving F1 score  from 0.75 to 0.86.}
+      \resumeItem{Applied Bayesian Optimization(\textbf{Optuna}) to tune XGBoost and used \textbf{SHAP} to interpret and regularize model predictions.}
+      \resumeItem{Conducted \textbf{statistical hypothesis testing} (t-tests, ANOVA) on 20+ categorized financial features to identify key predictors of cash flow instability, improving risk assessment and reducing default exposure.}
+      % \resumeItem{\textbf{Engineered} 15+ predictive features from 9,000+ customers daily spending patterns and Florida economic data, leveraging seasonality and segmentation to enhance cash flow forecasts.}
+    \resumeItemListEnd
+
+     \resumeSubheading
+      {Tata Consultancy Services }{Oct 2020 -- Jun 2023}
+      {\textnormal{Software Engineer $|$ Data}} % Updated Job Title
+      {\textnormal{Bengaluru, India}}
+\resumeItemListStart
+    
+          \resumeItem{Developed unattended RPA bots to automate core banking and CRM operations to process terabytes of data, scripted in Python and PowerShell with REST APIs,  \textbf{saving 2,500+ hours and \$135k annually} by reducing manual labor.}
+      \resumeItem{Built an\textbf{ error analytics} and proactive alerting framework by mining bot run telemetry, applying lightweight Python anomaly detection, and designing SQL data models, improving SLA adherence by 15\%.}
+
+      \resumeItem{Led \textbf{cross-functional collaboration} with data architects and app teams to build a \textbf{CI/CD} and monitoring framework on AA Cloud with containerized runners, enabling canary deployments and rollbacks, ensuring \textbf{99.5\% uptime}.}
+       \resumeItem{Created Bot Insight and health check \textbf{dashboards} to monitor systems and engage stakeholders, cutting MTTR by 25\%.}
+       \resumeItem{\textbf{Proposed and built} a drift-detection mechanism, reducing team workload, earning the Excellence Award at town hall.} % Added item
+      % \resumeItem{\textbf{Trained and fine-tuned} Automation Anywhere’s IQ Bot to automate unstructured document processing, improving extraction accuracy and reducing manual errors using cognitive automation techniques.}
+    % \resumeItem{Collaborated with \textbf{cross-functional teams} including business analysts and infrastructure engineers to gather requirements and deploy reliable automation workflows in production.}
+      % \resumeItem{Built \textbf{interactive dashboards using Power BI} to visualize real-time RPA metrics, transaction trends, and system performance KPIs, empowering leadership with actionable insights for data-driven decision-making.}
+      %  \resumeItem{Built \textbf{Power BI} dashboards to track KPIs and metrics, enabling data-driven decisions and early detection of bottlenecks.}
+      % \resumeItem{\textbf{Awarded Outstanding Team Member} for exceptional contributions to system reliability and automation efficiency.} % Slightly rephrased award
+\resumeItemListEnd
+
+  \resumeSubheading
+      {Schizophrenia \& Psychosis Action Alliance  }{Jul 2025 -- Oct 2025}
+      {\textnormal{AI Engineer Intern}}
+      {\textnormal{Alexandria, Virginia}}
+    \vspace{-5pt}
+     \resumeItemListStart
+   \resumeItem {Scraped public housing data from multiple sources using Playwright and Javascript, generating semi-structured JSON.}
+    \resumeItem{Built a\textbf{ distributed scraping pipeline} with Celery and Redis, enabling parallel data extraction across all 50 U.S. states.}
+     \resumeItem {Developed an agentic AI chatbot using RAG with FAISS for retrieval, integrating a\textbf{ LoRA-fine-tuned LLaMA-70B model} orchestrated via LangChain and LangSmith for evaluation, tracing, and performance optimization.}
+   \vspace{-9pt}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\newline{}
+\section{TECHNICAL SKILLS}
+   \resumeItemListStart
+   \vspace{-2pt}
+     \resumeItem{\textbf{Programming Languages}{: Python, R, C, Powershell, SQL.}}
+     \vspace{-6pt}
+     \resumeItem{\textbf{Data Science \& Analytics}{:  Statistical Analysis, Time Series Forecasting, Causal Inference, Data Wrangling, Tableau. }}\\
+     \vspace{-2pt}
+     \resumeItem{\textbf{Data Engineering \& Cloud}{: AWS, GCP, IBM Cloud, PySpark, Airflow, Kafka, Docker, Mage AI, Redis, Celery.}}
+         \vspace{-6pt}
+     \resumeItem{\textbf{Machine Learning Skills}{: Numpy, Pandas, Supervised/unsupervised learning, Tensorflow, Scikit-Learn, PCA, Keras.}}
+          \vspace{-6pt}
+    \resumeItem{\textbf{Generative AI}{: RAG, Fine Tuning, Quantization, Langchain, CLIP, Stable Diffusion, GANs, Hugging Face, FAISS}}
+     \vspace{-6pt}
+     \resumeItem{\textbf{Software Development Practices \& Tools}{: Agile, Scrum, Git, Jira, VS Code.}}
+   \vspace{-14pt}
+   \resumeItemListEnd
+
+%-----------PROJECTS---------------
+\newline{}
+\section{PROJECTS}
+\resumeSubHeadingListStart
+    \vspace{-5pt}
+     \vspace{-4pt}
+         \resumeProjectHeading % Updated Project
+        {\textbf{ Personalized Instacart Product Recommender}}
+        % \href{https://github.com/jwalith/}{\underline{ NYC Taxi Data Pipeline and Analysis}}}}
+        {Nov 2024 -- Dec 2024}
+          \vspace{-14pt}
+          \resumeItemListStart
+\resumeItem{}Conducted EDA and built a next-basket recommendation system on Instacart dataset(\textbf{1.75M} orders, \textbf{10M+} interactions)
+% \vspace{-4pt}
+\resumeItem{} Simulated \textbf{experimental evaluation} with XGB, LightGCN, and BERT4Rec using temporal validation, achieving a 12\% lift in Recall@20 over baselines with projected impact on customer retention and cross-sell revenue.
+    
+\resumeItemListEnd
+      \vspace{-4pt}
+           \vspace{5pt}
+       \vspace{-18pt}
+       % \vspace{-4pt}
+       \vspace{-4pt}
+         \resumeProjectHeading % Updated Project
+    {\textbf{Walmart Retail Sales Forecasting}}
+      % {\textbf{\href{https://github.com/jwalith/Adaptive-Ad-recommendations-with-RL-and-LLMs/}{\underline{High Frequency Price Prediction of Index Futures}}}}
+        {Feb 2023 -- Feb 2023}
+          \vspace{-12pt}
+          \resumeItemListStart
+\resumeItem{}Built hierarchical demand forecasting models (LightGBM + DeepAR) on Walmart retail sales (42K+ time series)
+\resumeItem{}Applied feature engineering on promotions, holidays, and price changes; achieved 0.92 RMSSE score, enabling data-driven pricing, inventory, and promotion optimization.
+
+
+%     {\textbf{High Frequency Price Prediction of Index Futures}}
+%       % {\textbf{\href{https://github.com/jwalith/Adaptive-Ad-recommendations-with-RL-and-LLMs/}{\underline{High Frequency Price Prediction of Index Futures}}}}
+%         {Feb 2023 -- Feb 2023}
+%           \vspace{-12pt}
+%           \resumeItemListStart
+% \resumeItem{}Built a price prediction system on index futures (3M ticks) using a  ensemble(\textbf{GBM+LSTM+Transformer}) model.
+% \resumeItem{}Achieved ~55\% directional accuracy and a simulated Sharpe ratio of ~1.8 through sliding-window validation and cost-aware backtesting, outperforming the best single model by +1.3pp accuracy and +0.3 Sharpe.
+
+
+
+\resumeItemListEnd
+      \vspace{-4pt}
+           \vspace{5pt}
+       \vspace{-18pt}
+        \vspace{-4pt}
+      \resumeProjectHeading
+        {\textbf{NYC Taxi Data Pipeline and Analysis}}
+        % {\textbf{\href{https://github.com/jwalith/LLM}{\underline{Personalized Product Recommender using Instacart Dataset}}}}
+        {Mar 2023 -- Mar 2023}
+          \vspace{-12pt}
+          \resumeItemListStart
+\resumeItem{}Built a scalable \textbf{GCP} data pipeline using Cloud Functions, \textbf{Mage AI}, and BigQuery to ingest, clean, and analyze NYC taxi data, with \textbf{Looker} dashboards for visualizing ride trends and peak hours.
+
+
+\resumeItemListEnd
+ \vspace{-4pt}
+           \vspace{5pt}
+       \vspace{-18pt}
+       \vspace{-4pt}
+
+\resumeSubHeadingListEnd
+
+\end{document}
+
+
+
+
+Developed and deployed predictive and econometric models to optimize customer pricing and retention strategies, driving measurable uplift in portfolio performance and improving overall ROI.
+
+Designed and analyzed controlled experiments (A/B, holdout testing, quasi-experimental methods) to quantify the causal impact of product and marketing initiatives, providing statistically sound recommendations for capital allocation decisions.
+
+Partnered with cross-functional stakeholders (Product, Marketing, Finance) to translate business objectives into quantitative frameworks, ensuring that insights directly influenced strategic investment priorities.
+
+Built scalable data pipelines and ETL workflows (SQL, AWS, Spark) to streamline data access and improve auditability, strengthening the integrity of financial and operational reporting.
+
+Delivered executive-level presentations and visualizations that distilled complex data into clear narratives, enabling senior leadership to make informed risk/reward trade-offs.
+
+Integrated internal and third-party datasets to enhance customer segmentation and credit/market risk-style modeling approaches, sharpening insights into audience behavior and ROI measurement.
+
+Conducted causal inference and uplift modeling to assess the effectiveness of incentive programs, marketing spend, and product initiatives, leading to more efficient capital deployment.
+
+Mentored junior analysts and scientists, establishing best practices in experimentation, model validation, and reporting rigor akin to banking/financial services analytical standards.

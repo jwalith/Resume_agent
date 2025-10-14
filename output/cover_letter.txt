@@ -1,0 +1,10 @@
+Dear Hiring Manager,
+
+I am writing to express my interest in the Software Engineer position at TechCorp Inc.. With my experience in python, java, javascript, I am confident that I would be a valuable addition to your team.
+
+My background aligns well with the requirements for this role, and I am excited about the opportunity to contribute to your organization's success.
+
+Thank you for considering my application.
+
+Best regards,
+[Your Name]

@@ -1,0 +1,33 @@
+{
+  "overall_score": 0.5722222222222222,
+  "category_scores": {
+    "skills": 0.2222222222222222,
+    "experience": 1.0,
+    "keywords": 0.6111111111111112
+  },
+  "gaps": [
+    "Missing skill: postgresql",
+    "Missing skill: mongodb",
+    "Missing skill: machine learning",
+    "Missing skill: mysql",
+    "Missing skill: angular",
+    "Missing skill: docker",
+    "Missing skill: azure",
+    "Missing skill: aws",
+    "Missing skill: vue",
+    "Missing skill: kubernetes",
+    "Missing skill: sql",
+    "Missing skill: gcp",
+    "Missing skill: ai",
+    "Missing skill: data science"
+  ],
+  "suggestions": [
+    "Consider adding 'machine learning' to your resume",
+    "Consider adding 'angular' to your resume",
+    "Consider adding 'azure' to your resume",
+    "Consider adding 'vue' to your resume",
+    "Consider adding 'kubernetes' to your resume",
+    "Consider adding 'gcp' to your resume",
+    "Consider adding 'data science' to your resume"
+  ]
+}

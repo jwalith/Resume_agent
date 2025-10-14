@@ -1,0 +1,164 @@
+{
+  "name": "Shanmukha Jwalith Kristam",
+  "contact_info": {
+    "email": null,
+    "phone": "(862) 263-3396",
+    "location": "NY",
+    "github": null,
+    "linkedin": null
+  },
+  "summary": null,
+  "work_experience": [
+    {
+      "company": "Welspot",
+      "position": "Data Science Intern",
+      "duration": "May 2024 -- Aug 2024",
+      "location": "Miami, Florida",
+      "technologies": [
+        "XGBoost",
+        "RNN (PyTorch)",
+        "AWS SageMaker",
+        "Optuna",
+        "Bayesian Optimization",
+        "Statistical Hypothesis Testing"
+      ],
+      "description": "Developed and compared XGBoost and RNN (PyTorch) models on AWS SageMaker for 3-month cash flow and risk forecasting, achieving 86% accuracy with XGBoost as the final production model. Performed time series decomposition and causal analysis to identify key drivers of cash flow variability. Engineered 15+ predictive features from 9,000+ customers daily spending patterns and Florida economic data, leveraging seasonality and segmentation to enhance cash flow forecasts. Conducted statistical hypothesis testing (t-tests, ANOVA) on 20+ categorized financial features to identify key predictors of cash flow instability, improving risk assessment and reducing default exposure."
+    },
+    {
+      "company": "Tata Consultancy Services",
+      "position": "Software Engineer | Data",
+      "duration": "Oct 2020 -- Jun 2023",
+      "location": "Bengaluru, India",
+      "technologies": [
+        "Python",
+        "PowerShell",
+        "REST APIs",
+        "SQL",
+        "Power BI",
+        "Automation Anywhere IQ Bot",
+        "Cognitive Automation"
+      ],
+      "description": "Developed unattended RPA bots to automate core banking and CRM operations to process terabytes of data, scripted in Python and PowerShell with REST APIs, saving 2,500+ hours and $135k annually by reducing manual labor. Built an error analytics and proactive alerting framework by mining bot run telemetry, applying lightweight Python anomaly detection, and designing SQL data models, improving SLA adherence by 15%. Led cross-functional collaboration with data architects and app teams to build a Bot Insight and health check dashboards to monitor systems and engage stakeholders, cutting MTTR by 25%. Proposed and built a drift-detection mechanism, reducing team workload, earning the Excellence Award at town hall. Trained and fine-tuned Automation Anywhere's IQ Bot to automate unstructured document processing, improving extraction accuracy and reducing manual errors using cognitive automation techniques. Collaborated with cross-functional teams including business analysts and infrastructure engineers to gather requirements and deploy reliable automation workflows in production. Built interactive dashboards using Power BI to visualize real-time RPA metrics, transaction trends, and system performance KPIs, empowering leadership with actionable insights for data-driven decision-making. Awarded Outstanding Team Member for exceptional contributions to system reliability and automation efficiency."
+    },
+    {
+      "company": "Schizophrenia & Psychosis Action Alliance",
+      "position": "AI Engineer Intern",
+      "duration": "Jul 2025 -- Oct 2025",
+      "location": "Alexandria, Virginia",
+      "technologies": [
+        "Playwright",
+        "Javascript",
+        "Celery",
+        "Redis",
+        "RAG",
+        "FAISS",
+        "LLaMA-70B",
+        "LangChain",
+        "LangSmith",
+        "LoRA Fine-tuning"
+      ],
+      "description": "Scraped public housing data from multiple sources using Playwright and Javascript, generating semi-structured JSON. Built a distributed scraping pipeline with Celery and Redis, enabling parallel data extraction across all 50 U.S. states. Developed an agentic AI chatbot using RAG with FAISS for retrieval, integrating a LoRA-fine-tuned LLaMA-70B model orchestrated via LangChain and LangSmith for evaluation, tracing, and performance optimization."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personalized Instacart Product Recommender",
+      "duration": "Nov 2024 -- Dec 2024",
+      "description": "Conducted EDA and built a next-basket recommendation system on Instacart dataset(1.75M orders, 10M+ interactions). Simulated experimental evaluation with XGB, LightGCN, and BERT4Rec using temporal validation, achieving a 12% lift in Recall@20 over baselines with projected impact on customer retention and cross-sell revenue.",
+      "technologies": [
+        "XGB",
+        "LightGCN",
+        "BERT4Rec"
+      ]
+    },
+    {
+      "name": "Walmart Retail Sales Forecasting",
+      "duration": "Feb 2023 -- Feb 2023",
+      "description": "Built hierarchical demand forecasting models (LightGBM + DeepAR) on Walmart retail sales (42K+ time series). Applied feature engineering on promotions, holidays, and price changes; achieved 0.92 RMSSE score, enabling data-driven pricing, inventory, and promotion optimization.",
+      "technologies": [
+        "LightGBM",
+        "DeepAR"
+      ]
+    },
+    {
+      "name": "High Frequency Price Prediction of Index Futures",
+      "duration": "Feb 2023 -- Feb 2023",
+      "description": "Built a price prediction system on index futures (3M ticks) using a ensemble(GBM+LSTM+Transformer) model. Achieved ~55% directional accuracy and a simulated Sharpe ratio of ~1.8 through sliding-window validation and cost-aware backtesting, outperforming the best single model by +1.3pp accuracy and +0.3 Sharpe.",
+      "technologies": [
+        "GBM",
+        "LSTM",
+        "Transformer"
+      ]
+    },
+    {
+      "name": "NYC Taxi Data Pipeline and Analysis",
+      "duration": "Mar 2023 -- Mar 2023",
+      "description": "Built a scalable GCP data pipeline using Cloud Functions, Mage AI, and BigQuery to ingest, clean, and analyze NYC taxi data, with Looker dashboards for visualizing ride trends and peak hours.",
+      "technologies": [
+        "GCP",
+        "Cloud Functions",
+        "Mage AI",
+        "BigQuery",
+        "Looker"
+      ]
+    }
+  ],
+  "technical_skills": [
+    "Python",
+    "R",
+    "C",
+    "Powershell",
+    "SQL",
+    "Statistical Analysis",
+    "Time Series Forecasting",
+    "Causal Inference",
+    "Data Wrangling",
+    "Tableau",
+    "AWS",
+    "GCP",
+    "IBM Cloud",
+    "PySpark",
+    "Airflow",
+    "Kafka",
+    "Docker",
+    "Mage AI",
+    "Redis",
+    "Celery",
+    "Numpy",
+    "Pandas",
+    "Supervised/unsupervised learning",
+    "Tensorflow",
+    "Scikit-Learn",
+    "PCA",
+    "Keras",
+    "RAG",
+    "Fine Tuning",
+    "Quantization",
+    "Langchain",
+    "CLIP",
+    "Stable Diffusion",
+    "GANs",
+    "Hugging Face",
+    "FAISS",
+    "Agile",
+    "Scrum",
+    "Git",
+    "Jira",
+    "VS Code"
+  ],
+  "key_achievements": null,
+  "education": [
+    {
+      "institution": "Stony Brook University",
+      "degree": "Master of Science in Data Science",
+      "duration": "Aug 2023 -- May 2025",
+      "gpa": "3.61/4"
+    },
+    {
+      "institution": "GITAM University",
+      "degree": "Bachelor of Technology in Computer Science",
+      "duration": "Jun 2016 -- Apr 2020",
+      "gpa": "8.1/10"
+    }
+  ]
+}

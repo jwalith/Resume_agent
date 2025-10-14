@@ -1,0 +1,85 @@
+{
+  "new_summary": "Experienced professional seeking Software Engineer position. Skilled in python, java, javascript with proven track record of delivering results.",
+  "cover_letter": "Dear Hiring Manager,\n\nI am writing to express my interest in the Software Engineer position at TechCorp Inc.. With my experience in python, java, javascript, I am confident that I would be a valuable addition to your team.\n\nMy background aligns well with the requirements for this role, and I am excited about the opportunity to contribute to your organization's success.\n\nThank you for considering my application.\n\nBest regards,\n[Your Name]",
+  "recruiter_summary": "Strong candidate for Software Engineer role with expertise in python, java, javascript. Relevant experience and skills match job requirements.",
+  "rewritten_experiences": [
+    {
+      "title": "Software Engineer",
+      "company": "",
+      "duration": "",
+      "bullets": [],
+      "skills_used": []
+    },
+    {
+      "title": "Experienced software engineer with 4+ years in full-stack development. Passionate about building scalable web applications and working with modern technologies. Strong background in JavaScript, Python, and cloud platforms.",
+      "company": "",
+      "duration": "",
+      "bullets": [],
+      "skills_used": []
+    },
+    {
+      "title": "Senior Software Engineer | TechStart Inc. | Jan 2021 - Present",
+      "company": "",
+      "duration": "",
+      "bullets": [
+        "• Led development of microservices architecture serving 100K+ users (utilizing python)",
+        "• Built RESTful APIs using Python and Django, improving response time by 35% (utilizing java)",
+        "• Implemented CI/CD pipelines using Jenkins, reducing deployment time by 50% (utilizing python)",
+        "• Collaborated with product team to deliver features on time and within budget (utilizing python)"
+      ],
+      "skills_used": []
+    },
+    {
+      "title": "• Mentored 2 junior developers and conducted code reviews",
+      "company": "",
+      "duration": "",
+      "bullets": [],
+      "skills_used": []
+    },
+    {
+      "title": "Software Engineer | WebSolutions LLC | Jun 2019 - Dec 2020",
+      "company": "",
+      "duration": "",
+      "bullets": [
+        "• Developed responsive web applications using React and Node.js (utilizing python)",
+        "• Created database schemas and optimized queries for PostgreSQL (utilizing python)",
+        "• Integrated third-party APIs and payment processing systems (utilizing python)",
+        "• Participated in Agile development process and sprint planning (utilizing python)",
+        "• Improved application performance by 40% through code optimization (utilizing python)"
+      ],
+      "skills_used": []
+    },
+    {
+      "title": "Junior Developer | CodeCraft Studio | Jan 2018 - May 2019",
+      "company": "",
+      "duration": "",
+      "bullets": [
+        "• Built frontend components using React and JavaScript (utilizing python)",
+        "• Worked with backend team to integrate APIs and data services (utilizing python)",
+        "• Fixed bugs and implemented new features based on client requirements (utilizing python)",
+        "• Learned best practices for version control and collaborative development (utilizing python)"
+      ],
+      "skills_used": []
+    },
+    {
+      "title": "• AWS Certified Developer Associate (2022)",
+      "company": "",
+      "duration": "",
+      "bullets": [
+        "• Google Cloud Platform Fundamentals (2021) (utilizing python)"
+      ],
+      "skills_used": []
+    }
+  ],
+  "optimized_skills": {
+    "technical": [
+      "python",
+      "java",
+      "javascript",
+      "react",
+      "node.js"
+    ],
+    "soft": [],
+    "tools": []
+  }
+}
